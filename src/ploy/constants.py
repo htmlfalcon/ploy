@@ -1,0 +1,22 @@
+"""Application constants."""
+
+from pathlib import Path
+
+VERSION = "0.1.0"
+
+CONFIG_FILE = Path("servers.yaml")
+LOG_FILE = Path("ploy.log")
+
+DEFAULT_SSH_PORT = 22
+SSH_TIMEOUT = 15
+DEFAULT_ROOT_USER = "root"
+
+PASSWORD_LENGTH = 24
+USERNAME_LENGTH = 8
+USERNAME_SUFFIX_MIN = 1000
+USERNAME_SUFFIX_MAX = 9999
+PASSWORD_SPECIAL_CHARS = "!@#$%^&*"
+
+COLOR_TITLE = 1
+COLOR_SELECTED = 2
+COLOR_NORMAL = 3
